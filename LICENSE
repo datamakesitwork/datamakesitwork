@@ -1,0 +1,293 @@
+                  DATA makes it work Noncommercial License
+                         Version 1.0 (DMIW-NC-1.0)
+
+   Copyright (c) 2026 DATA Annen (DATA makes it work)
+
+   This license has two parts. Part 1 sets the conditions that make this
+   license noncommercial and require credit. Part 2 is the text of the
+   Apache License, Version 2.0, used here as the base terms. Where the two
+   parts disagree, Part 1 wins.
+
+   This is not the Apache License and is not endorsed by The Apache
+   Software Foundation. It is also not an "open source" license as the
+   Open Source Initiative defines the term, because it limits commercial
+   use. The source is available to read, learn from and build on for
+   noncommercial purposes.
+
+   ======================================================================
+   PART 1: NONCOMMERCIAL AND CREDIT CONDITIONS
+   ======================================================================
+
+   1. Definitions. The words defined in Part 2 ("Work", "Derivative
+      Works", "You", "Licensor" and the others) mean the same here.
+      "Licensor" means DATA Annen, who publishes as DATA makes it work.
+      "License" means this whole document, Part 1 and Part 2 together.
+
+      "Commercial Purpose" means any use intended for, or directed toward,
+      commercial advantage or money, whether paid to You or to anyone
+      else. It includes, for example:
+
+      (a) selling, renting, leasing or licensing the Work or a Derivative
+          Work, or charging for access to it;
+      (b) including the Work or a Derivative Work, in whole or in part,
+          in a product, service, app, device or event that is sold, paid
+          for, sponsored or supported by advertising;
+      (c) using the Work to provide paid services to others, such as
+          consulting, production, installation, hosting or support;
+      (d) use by or for a business, company or organization in the course
+          of its commercial activities;
+      (e) using the Work, or anything made with it, in media that earns
+          money, such as monetized, sponsored or paid videos, streams,
+          courses or posts.
+
+      "Noncommercial Purpose" means any purpose that is not a Commercial
+      Purpose, for example personal use, hobby projects, learning,
+      teaching, research, and work by schools, libraries and charities
+      that earns no money from the Work.
+
+   2. Noncommercial use only. The rights granted in Part 2, including the
+      patent license in Section 3 of Part 2, are granted only for
+      Noncommercial Purposes. This License grants no right to use,
+      reproduce, modify, distribute, sublicense or otherwise exploit the
+      Work or any Derivative Work for a Commercial Purpose.
+
+   3. Commercial use with permission. Commercial use is allowed only with
+      the Licensor's prior written permission, on terms the Licensor
+      chooses (for example a separate commercial license, a fee, or a
+      sponsorship). To ask, contact the Licensor at
+      datamakesitwork@gmail.com or through https://datamakesitwork.com.
+      Permission covers only what it names in writing; it is not
+      transferable unless it says so.
+
+   4. Credit is required. Every project, product, publication or piece of
+      media that uses, includes or is derived from the Work, in whole or
+      in part, must give visible credit to the Licensor, in a form such
+      as:
+
+          Based on <name of the Work> by DATA makes it work
+          (https://github.com/datamakesitwork)
+
+      The credit must appear in each of these places that the project
+      has: its README or main documentation; its credits, "about" or
+      help screen; and, for videos, streams, posts or articles, the
+      description, credits or text accompanying them. The credit must be
+      at least as visible as credits given to any other contributor, and
+      must stay in place in every copy and Derivative Work. This is in
+      addition to the notices required by Section 4 of Part 2.
+
+   5. No endorsement. The credit in condition 4 must not suggest that the
+      Licensor sponsors, approves or is connected with You or Your
+      project, unless the Licensor has agreed to that in writing. This
+      License grants no right to use the names "DATA makes it work",
+      "DATA Makes It Work", "DMIW" or "datamakesitwork", or the
+      Licensor's logos, except as needed to give the credit in
+      condition 4.
+
+   6. The conditions stay with the Work. Any copy of the Work, and any
+      Derivative Work, that You distribute or make available must be
+      licensed under this same License, including Part 1, and must
+      include a copy of this License. Despite Section 4 of Part 2, You may
+      not offer the Work or any Derivative Work under terms that remove,
+      weaken or contradict any condition in Part 1. You may add terms for
+      Your own modifications only if they do not conflict with this
+      License.
+
+   7. Ending and restoring Your rights. If You break any condition of this
+      License, Your rights under it end automatically. If it is the first
+      time the Licensor has notified You of a breach, Your rights are
+      restored if You fully fix the breach within 30 days of that notice.
+      Rights that others received from You before the breach are not
+      affected, as long as they follow this License.
+
+   8. Third-party material. Some files in a repository may come from
+      others under their own licenses. Those files keep their own
+      licenses, and nothing here grants rights to them. The Licensor's
+      videos, images, music, logos and other media are not covered by
+      this License unless a file says so.
+
+   ======================================================================
+   PART 2: BASE TERMS (the Apache License, Version 2.0, unchanged)
+   ======================================================================
+
+   The text below is the Apache License, Version 2.0, January 2004,
+   http://www.apache.org/licenses/, reproduced without change. In it,
+   "this License" means this whole document, and every grant and
+   permission is subject to the conditions in Part 1.
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS

@@ -32,4 +32,11 @@ Let's make things, break things and learn from the data along the way.
 Brand partnerships, virtual production consulting, R&D and production: see the *Work with me* page on
 [datamakesitwork.com](https://datamakesitwork.com).
 
+## Licence
+
+Code we release here is free for noncommercial use under the **DMIW Noncommercial License 1.0** (see [LICENSE](LICENSE)):
+use it, learn from it and build on it, and credit DATA makes it work. For commercial use, ask us first at
+datamakesitwork@gmail.com. Each project repository carries its own copy of the licence. Our videos, music, logos and
+brand are not covered by it.
+
 DATA is a Dell Pro Precision Ambassador.
